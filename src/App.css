@@ -1,0 +1,112 @@
+@import 'tailwindcss';
+
+/* ========================================
+   GOOGLE FONTS IMPORT
+   ======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Cormorant+Garamond:wght@300;400;500;600&display=swap');
+
+/* ========================================
+   TAILWIND V4 THEME CONFIGURATION
+   ======================================== */
+
+@theme {
+  /* Custom colors */
+  --color-primary-cyan: #40ffaa;
+  --color-primary-blue: #4079ff;
+  --color-primary-light: #00ffff;
+
+  --color-background-dark: #0a1628;
+  --color-background-darker: #050b14;
+
+  --color-accent-teal: #40ffaa;
+  --color-accent-blue: #4079ff;
+
+  /* Custom font families */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Cormorant Garamond', serif;
+}
+
+/* ========================================
+   GRADIENT ANIMATIONS
+   ======================================== */
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 8s linear infinite;
+}
+
+.animate-gradient-fast {
+  animation: gradient 3s linear infinite;
+}
+
+.animate-gradient-slow {
+  animation: gradient 15s linear infinite;
+}
+
+/* ========================================
+   GLOBAL STYLES
+   ======================================== */
+
+html,
+body {
+  background-color: #0a1628;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: #0a1628;
+  color: white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* ========================================
+   CUSTOM SCROLLBAR
+   ======================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(17, 24, 39, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #40ffaa 0%, #4079ff 100%);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #40ffaa;
+}
+
+/* ========================================
+   UTILITY CLASSES FOR FONTS
+   ======================================== */
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
