@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import SplitText from '../components/ui/SplitText';
+import { useEffect, useRef, useState } from "react";
+import SplitText from "../components/ui/SplitText";
 
 function AboutPage() {
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -16,8 +16,8 @@ function AboutPage() {
 
     const container = containerRef.current;
     if (container) {
-      container.addEventListener('scroll', handleScroll);
-      return () => container.removeEventListener('scroll', handleScroll);
+      container.addEventListener("scroll", handleScroll);
+      return () => container.removeEventListener("scroll", handleScroll);
     }
   }, []);
 
@@ -122,7 +122,7 @@ function AboutPage() {
         className="about-container w-full h-full overflow-y-auto overflow-x-hidden scroll-smooth"
       >
         {/* Hero Section */}
-        <section className="relative min-h-screen flex items-center justify-center px-8 md:px-16">
+        <section className="relative min-h-[calc(100vh-200px)]  flex items-center justify-center px-8 md:px-16">
           {/* Background Image with Parallax - Full Screen */}
           <div
             className="absolute inset-0 image-parallax"
@@ -136,8 +136,8 @@ function AboutPage() {
                 alt="Nik"
                 className="w-full h-full object-contain"
                 style={{
-                  filter: 'brightness(0.5) contrast(1.05)',
-                  objectPosition: '70% 10%',
+                  filter: "brightness(0.5) contrast(1.05)",
+                  objectPosition: "70% 10%",
                 }}
               />
               {/* Gradient overlays for better text readability */}
@@ -153,7 +153,7 @@ function AboutPage() {
           <div className="relative z-10 max-w-7xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Left Side - Text Content */}
             <div className="space-y-8">
-              <div className="text-reveal" style={{ animationDelay: '0.2s' }}>
+              <div className="text-reveal" style={{ animationDelay: "0.2s" }}>
                 <p className="text-primary-cyan text-sm md:text-base tracking-[0.3em] uppercase mb-6 font-light">
                   Front-end Developer
                 </p>
@@ -161,7 +161,7 @@ function AboutPage() {
 
               <h1
                 className="display-font text-5xl md:text-7xl lg:text-8xl font-black leading-[0.95] text-reveal"
-                style={{ animationDelay: '0.4s' }}
+                style={{ animationDelay: "0.4s" }}
               >
                 Hi, I'm
                 <br />
@@ -172,7 +172,7 @@ function AboutPage() {
 
               <div
                 className="fade-in-up max-w-xl"
-                style={{ animationDelay: '0.6s' }}
+                style={{ animationDelay: "0.6s" }}
               >
                 <p className="text-xl md:text-2xl text-white/80 font-light leading-relaxed">
                   Crafting beautiful digital experiences with clean code and
@@ -183,7 +183,7 @@ function AboutPage() {
               {/* Quick Stats */}
               <div
                 className="fade-in-up flex flex-wrap gap-8 pt-4"
-                style={{ animationDelay: '0.8s' }}
+                style={{ animationDelay: "0.8s" }}
               >
                 <div>
                   <div className="text-3xl md:text-4xl font-bold text-primary-cyan">
@@ -240,7 +240,7 @@ function AboutPage() {
         </section>
 
         {/* Who I Am Section */}
-        <section className="relative min-h-screen bg-gradient-to-b from-background-dark via-background-darker to-background-dark px-8 md:px-16 py-32">
+        <section className="relative bg-gradient-to-b from-background-dark via-background-darker to-background-dark px-8 md:px-16 pt-16 pb-10">
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
               {/* Left Column - Large Number */}
@@ -260,13 +260,13 @@ function AboutPage() {
               <div className="lg:col-span-9 space-y-12">
                 <div>
                   <h2 className="display-font text-4xl md:text-5xl font-bold mb-8 leading-tight">
-                    The Developer Behind{' '}
+                    The Developer Behind{" "}
                     <span className="italic text-primary-cyan">the Code</span>
                   </h2>
 
                   <div className="space-y-6 text-lg md:text-xl text-white/70 leading-relaxed">
                     <p>
-                      I'm a Middle+ Front-end Developer with over{' '}
+                      I'm a Middle+ Front-end Developer with over{" "}
                       <span className="text-primary-cyan font-semibold">
                         5 years of commercial experience
                       </span>
@@ -277,7 +277,7 @@ function AboutPage() {
                     <p>
                       What drives me? The satisfaction of transforming complex
                       requirements into elegant solutions. I'm not just someone
-                      who writes code — I'm someone who{' '}
+                      who writes code — I'm someone who{" "}
                       <span className="text-white font-semibold">
                         asks the right questions
                       </span>
@@ -290,8 +290,8 @@ function AboutPage() {
                       clarify requirements, propose better approaches, and take
                       full ownership of technical decisions. When I see an
                       opportunity to improve something, I don't wait to be asked
-                      — I proactively suggest solutions and take responsibility
-                      for implementing them.
+                      — I proactively suggest solutions and take
+                      responsibility for implementing them.
                     </p>
                   </div>
                 </div>
@@ -312,7 +312,7 @@ function AboutPage() {
         </section>
 
         {/* How I Work Section */}
-        <section className="relative min-h-screen bg-background-dark px-8 md:px-16 py-32">
+        <section className="relative  bg-background-dark px-8 md:px-16 pt-16 pb-10">
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
               {/* Left Column */}
@@ -372,8 +372,8 @@ function AboutPage() {
                       I write readable, scalable code that follows established
                       patterns and makes it easy for any developer to jump in
                       and understand. I believe code quality isn't just about
-                      making it work — it's about making it maintainable for the
-                      long term.
+                      making it work — it's about making it maintainable for
+                      the long term.
                     </p>
                   </div>
 
@@ -396,7 +396,7 @@ function AboutPage() {
         </section>
 
         {/* Why People Trust Me Section */}
-        <section className="relative min-h-screen bg-gradient-to-b from-background-darker to-background-dark px-8 md:px-16 py-32">
+        <section className="relative  bg-gradient-to-b from-background-darker to-background-dark px-8 md:px-16 pt-16 pb-10">
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
               {/* Left Column */}
@@ -416,7 +416,7 @@ function AboutPage() {
               <div className="lg:col-span-9 space-y-12">
                 <div>
                   <h2 className="display-font text-4xl md:text-5xl font-bold mb-8 leading-tight">
-                    Track Record of{' '}
+                    Track Record of{" "}
                     <span className="italic text-primary-cyan">Excellence</span>
                   </h2>
 
@@ -453,18 +453,18 @@ function AboutPage() {
                       <p>
                         <span className="text-primary-cyan font-semibold">
                           Consistently rated 10/10
-                        </span>{' '}
-                        across all performance metrics—from technical competence
-                        and problem-solving to velocity and soft skills. These
-                        aren't just numbers; they reflect real client
-                        satisfaction and team trust.
+                        </span>{" "}
+                        across all performance metrics—from technical
+                        competence and problem-solving to velocity and soft
+                        skills. These aren't just numbers; they reflect real
+                        client satisfaction and team trust.
                       </p>
 
                       <p>
-                        My clients know they can count on me for{' '}
+                        My clients know they can count on me for{" "}
                         <span className="text-white font-semibold">
                           accurate estimates
-                        </span>{' '}
+                        </span>{" "}
                         that account for technical debt and risks. I complete
                         tasks within planned timeframes because I understand the
                         codebase deeply and anticipate challenges before they
@@ -476,7 +476,7 @@ function AboutPage() {
                         are unclear, I clarify them. When problems emerge, I
                         solve them. This reliability is why I maintain
                         <span className="text-primary-cyan font-semibold">
-                          {' '}
+                          {" "}
                           strong, long-term client relationships
                         </span>
                         .
